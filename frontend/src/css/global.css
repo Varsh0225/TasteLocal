@@ -1,0 +1,5 @@
+/* Design-system entry point. Legacy declarations load first, then the
+   presentation-ready TasteLocal system takes precedence. */
+@import "../styles/global.css";
+@import "./premium.css";
+@import "./responsive.css";
